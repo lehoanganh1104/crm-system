@@ -1,0 +1,9 @@
+E:\Job\crm-system\shared\src\main\java\common\exception\BusinessException.java
+E:\Job\crm-system\shared\src\main\java\common\exception\DuplicateResourceException.java
+E:\Job\crm-system\shared\src\main\java\common\exception\ErrorCode.java
+E:\Job\crm-system\shared\src\main\java\common\exception\GlobalExceptionHandler.java
+E:\Job\crm-system\shared\src\main\java\common\exception\InvalidResourceException.java
+E:\Job\crm-system\shared\src\main\java\common\exception\ResourceNotFoundException.java
+E:\Job\crm-system\shared\src\main\java\common\response\ApiResponse.java
+E:\Job\crm-system\shared\src\main\java\common\response\Pager.java
+E:\Job\crm-system\shared\src\main\java\domain\event\UserCreatedEvent.java

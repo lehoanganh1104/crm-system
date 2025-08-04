@@ -1,0 +1,9 @@
+com\example\domain\repository\UserRepository.class
+com\example\domain\valueobject\Email.class
+com\example\domain\model\UserRole.class
+com\example\domain\model\Auditable.class
+com\example\domain\repository\RoleRepository.class
+com\example\domain\model\Role.class
+com\example\domain\valueobject\Username.class
+com\example\application\dto\request\UserUpdateRequest.class
+com\example\domain\model\User.class

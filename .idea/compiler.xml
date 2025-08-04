@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="notification-management" />
+        <module name="share" />
+        <module name="camunda_engine" />
+        <module name="user-management" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="crm-core" target="21" />
+      <module name="shared" target="21" />
+      <module name="user-module" target="21" />
+      <module name="user_management" target="21" />
+    </bytecodeTargetLevel>
+  </component>
+</project>
